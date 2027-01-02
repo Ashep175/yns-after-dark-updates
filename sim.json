@@ -1,0 +1,10 @@
+{
+ "version": "v1.0.185-fights.28",
+ "zip": "wowsimforever.zip",
+ "sha256": "258e899fc18589ec3c0204ef359ad931f174685dcd284ce77502725af71aeb91",
+ "built": "2027-01-01 22:52 UTC",
+ "parts": [
+  "sim-v1.0.185-fights.28.1"
+ ],
+ "bytes": 21564295
+}
